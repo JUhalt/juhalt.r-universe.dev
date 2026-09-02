@@ -3,5 +3,10 @@
     "package": "solomonR",
     "url": "https://github.com/JUhalt/solomonR",
     "branch": "*release"
+  },
+  {
+    "package": "contentvalidR",
+    "url": "https://github.com/JUhalt/contentvalidR",
+    "branch": "*release"
   }
 ]
