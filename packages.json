@@ -8,5 +8,10 @@
     "package": "contentvalidR",
     "url": "https://github.com/JUhalt/contentvalidR",
     "branch": "*release"
+  },
+  {
+    "package": "nomologR",
+    "url": "https://github.com/JUhalt/nomologR",
+    "branch": "master"
   }
 ]
