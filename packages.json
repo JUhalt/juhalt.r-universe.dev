@@ -13,7 +13,7 @@
         "package":  "nomologR",
         "url":  "https://github.com/JUhalt/nomologR",
         "branch":  "*release"
-    }
+    },
     {
         "package":  "qtpR",
         "url":  "https://github.com/JUhalt/qtpR",
